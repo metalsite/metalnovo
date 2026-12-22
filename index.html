@@ -180,7 +180,7 @@ function render(){
     lists =
       section("Esta semana","Últimos 7 dias",filtered.filter(r=>daysAgo(r.releaseDate,ref)<=7),ref) +
       section("Este mês","8 a 30 dias atrás",filtered.filter(r=>{const d=daysAgo(r.releaseDate,ref);return d>7&&d<=30;}),ref) +
-      section("Favoritos guardados","Fora da janela",filtered.filter(r=>daysAgo(r.releaseDate,ref)>30),ref);
+      section("Arquivo 2026","Novembro e meses anteriores",filtered.filter(r=>daysAgo(r.releaseDate,ref)>30),ref);
   } else {
     lists = GENRE_ORDER.map(g=>section(GENRES[g],
       filtered.filter(r=>r.genre===g).length+" lançamento(s)",
