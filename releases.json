@@ -1,7 +1,7 @@
 {
-  "collected_at": "2026-12-22T03:04:00-03:00",
+  "collected_at": "2026-12-22T00:50:00-03:00",
   "collected_date": "2026-12-22",
-  "count": 29,
+  "count": 136,
   "releases": [
     {
       "band": "Beer Cannon",
@@ -13,6 +13,39 @@
       "sourceName": "",
       "sourceUrl": "",
       "summary": "Segundo EP da banda britânica de thrash, com vídeo da faixa “Power to Decimate”."
+    },
+    {
+      "band": "Moselig",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-21",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Black metal cru dinamarquês do álbum Død i Dynd, pela Kunstkammer Productions, com montagem de filmes antigos.",
+      "title": "In Every Branch a Rope",
+      "videoId": "-fwpZPpFOJw"
+    },
+    {
+      "band": "FAUN",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-21",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-21-faun-join-napalm-records-and-release-winter/",
+      "summary": "Pagan/medieval folk; single com clipe marcando a entrada na Napalm Records.",
+      "title": "Winter",
+      "videoId": "T5O3BiltevA"
+    },
+    {
+      "band": "Drahktar",
+      "genre": "heavy",
+      "kind": "single",
+      "releaseDate": "2026-12-21",
+      "sourceName": "Whiplash",
+      "sourceUrl": "https://whiplash.net/materias/news_664/386089.html",
+      "summary": "Power metal brasileiro com arranjos progressivos e neoclássicos; single com clipe.",
+      "title": "Reconquest",
+      "videoId": "RXJ1yww1s28"
     },
     {
       "band": "Distant Morning",
@@ -37,6 +70,28 @@
       "summary": "Banda sueca de sleaze metal; single e vídeo oficial lançados pela Frontiers Music Srl."
     },
     {
+      "band": "Zanpanzar",
+      "genre": "outros",
+      "kind": "clipe",
+      "releaseDate": "2026-12-20",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Gothic rock em versão ao vivo oficial (Castle Version).",
+      "title": "Draculean Mysteries",
+      "videoId": "CTZbC_Mt5bM"
+    },
+    {
+      "band": "Snow White Blood",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-20",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single de metal sinfônico/power dos alemães do Snow White Blood.",
+      "title": "Bard's Song",
+      "videoId": "j7TC_45_oM0"
+    },
+    {
       "band": "O Nervo",
       "title": "Fight",
       "genre": "outros",
@@ -46,6 +101,28 @@
       "sourceName": "whiplash.net",
       "sourceUrl": "https://whiplash.net/materias/news_664/386065.html",
       "summary": "Banda paulistana; single e videoclipe com referências ao hard rock e ao metal dos anos 1990."
+    },
+    {
+      "band": "Feelament",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-20",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-20-feelament-release-red-as-a-self-released-digital-single/",
+      "summary": "Single independente de groove metal/metalcore com clipe oficial.",
+      "title": "red",
+      "videoId": "K4vov8I2adM"
+    },
+    {
+      "band": "The Pulse Theory",
+      "title": "The Abyss",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-19",
+      "videoId": "N1tmIcBEJ_g",
+      "sourceName": "www.metalcrawlspace.com",
+      "sourceUrl": "https://www.metalcrawlspace.com/post/the-pulse-theory-dreaming-in-dystopia-the-abyss",
+      "summary": "Banda de Bangalore, na Índia; clipe da faixa de abertura do álbum conceitual “Dreaming in Dystopia”."
     },
     {
       "band": "Seventh Dimension",
@@ -70,15 +147,59 @@
       "summary": "Banda carioca de metal mandrake; clipe oficial publicado pela Moonshine Studios."
     },
     {
-      "band": "The Pulse Theory",
-      "title": "The Abyss",
+      "band": "Winterot",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single de deathcore com clipe oficial lançado em dezembro.",
+      "title": "Ov Bitterness & Anguish",
+      "videoId": "vZdNlTxEhtg"
+    },
+    {
+      "band": "Thy Despair",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Kronos Mortus News",
+      "sourceUrl": "https://kronosmortusnews.com/2026/12/18/thy-despair-zayka-ajattara-tribute/",
+      "summary": "Dark/gothic doom sinfônico; single com clipe em tributo ao Ajattara.",
+      "title": "Zayka",
+      "videoId": "8ytTpiFwKD4"
+    },
+    {
+      "band": "Robse",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Death metal melódico com toques folk, lançado pela Reaper Entertainment.",
+      "title": "Here We Go And Rise Again",
+      "videoId": "8ARmOyNp-ik"
+    },
+    {
+      "band": "Pain of Salvation",
       "genre": "prog",
       "kind": "clipe",
-      "releaseDate": "2026-12-19",
-      "videoId": "N1tmIcBEJ_g",
-      "sourceName": "www.metalcrawlspace.com",
-      "sourceUrl": "https://www.metalcrawlspace.com/post/the-pulse-theory-dreaming-in-dystopia-the-abyss",
-      "summary": "Banda de Bangalore, na Índia; clipe da faixa de abertura do álbum conceitual “Dreaming in Dystopia”."
+      "releaseDate": "2026-12-18",
+      "sourceName": "BraveWords",
+      "sourceUrl": "https://bravewords.com/news/pain-of-salvation-set-march-release-date-for-the-deep-end-album-official-from-the-deep-video-streaming/",
+      "summary": "Single de metal progressivo pela InsideOut, prévia do álbum The Deep End, previsto para março de 2027.",
+      "title": "From the Deep",
+      "videoId": "ch3N01b5dro"
+    },
+    {
+      "band": "Magnadur",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Death metal melódico finlandês; faixa do EP Blackened by the Cold.",
+      "title": "Deadly Valentine",
+      "videoId": "zAc_SXo4vtg"
     },
     {
       "band": "Knife",
@@ -90,6 +211,72 @@
       "sourceName": "www.metalcrawlspace.com",
       "sourceUrl": "https://www.metalcrawlspace.com/post/knife-into-your-nightmare-napalm-records",
       "summary": "Terceiro álbum da banda alemã de blackened speed metal, pela Napalm Records; vídeo de “Teeth Of The Devil”."
+    },
+    {
+      "band": "Emperors Lair",
+      "genre": "doom",
+      "kind": "clipe",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Stoner doom psicodélico alemão pela Argonauta Records; álbum previsto para janeiro de 2027.",
+      "title": "EVA-23",
+      "videoId": "b1PuOrHYxs8"
+    },
+    {
+      "band": "Drift Into Black",
+      "genre": "doom",
+      "kind": "clipe",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-18-drift-into-black-releases-a-guest-room-graveyard-video/",
+      "summary": "Doom melódico/gothic; clipe do álbum When Ashes Remain, previsto para janeiro de 2027.",
+      "title": "A Guest Room Graveyard",
+      "videoId": "gWQE_35e3zI"
+    },
+    {
+      "band": "Dragony",
+      "genre": "heavy",
+      "kind": "single",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Insider",
+      "sourceUrl": "https://metalinsider.net/video/dragony-unveil-the-erlking-video-new-album-arriving-in-march",
+      "summary": "Power sinfônico austríaco; single com clipe, álbum previsto para março de 2027.",
+      "title": "The Erlking",
+      "videoId": "t1InX3-fSeM"
+    },
+    {
+      "band": "Art of Shock",
+      "genre": "thrash",
+      "kind": "single",
+      "releaseDate": "2026-12-18",
+      "sourceName": "Metal Devastation Radio",
+      "sourceUrl": "https://metaldevastationradio.com/thebeast/blog/29655/",
+      "summary": "Heavy/thrash americano; single com clipe oficial.",
+      "title": "Forget Us All",
+      "videoId": "5eLdxFgDwV0"
+    },
+    {
+      "band": "Wilderun",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-17",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single de metal progressivo/folk com participação de Olli Vänskä.",
+      "title": "The Rolling of the Stones",
+      "videoId": "N990iI7BgZE"
+    },
+    {
+      "band": "Queen of Spades",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-17",
+      "sourceName": "FemMetal",
+      "sourceUrl": "https://femmetal.rocks/2026/12/20/queen-of-spades-what-remains-new-single/",
+      "summary": "Groove/modern metal holandês; single com clipe, álbum previsto para abril de 2027.",
+      "title": "What Remains",
+      "videoId": "F2E1sjLmzWc"
     },
     {
       "band": "Primal Fear",
@@ -114,15 +301,26 @@
       "summary": "Single de estreia da banda de Andy Brings, ex-guitarrista do Sodom; álbum previsto para o outono de 2027."
     },
     {
-      "band": "Kalt Vindur",
-      "title": "Ataraxia",
-      "genre": "black",
+      "band": "Avalanch",
+      "genre": "heavy",
       "kind": "clipe",
+      "releaseDate": "2026-12-17",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single dos espanhóis do Avalanch pela Maldito Records, prévia do álbum Expiación.",
+      "title": "Alianza",
+      "videoId": "E_IrbVpWKoU"
+    },
+    {
+      "band": "The Jötunn",
+      "genre": "metalcore",
+      "kind": "single",
       "releaseDate": "2026-12-16",
-      "videoId": "4kZMhRsJyiE",
-      "sourceName": "mhf-mag.com",
-      "sourceUrl": "https://mhf-mag.com/kalt-vindur-dream-with-eyes-open-in-new-video-ataraxia/",
-      "summary": "Banda polonesa de black metal; vídeo de faixa do álbum “The Void of Time”, lançado pela The Circle Music."
+      "sourceName": "Metal Crawlspace",
+      "sourceUrl": "https://www.metalcrawlspace.com/post/the-jotunn-vacant-pathways-single",
+      "summary": "Deathcore melódico; single independente com clipe oficial.",
+      "title": "Vacant Pathways",
+      "videoId": "0hXEuWTxjaw"
     },
     {
       "band": "Skin Culture",
@@ -134,6 +332,50 @@
       "sourceName": "mnpmetalnopapel.wixsite.com",
       "sourceUrl": "https://mnpmetalnopapel.wixsite.com/metalnopapel/post/skin-culture-lan%C3%A7a-achiever-primeiro-single-e-videoclipe-de-seu-pr%C3%B3ximo-%C3%A1lbum-dark-enneagram",
       "summary": "Banda brasileira de groove metal com elementos de metalcore; single pela Combat Records que antecipa “Dark Enneagram”."
+    },
+    {
+      "band": "Serenity",
+      "genre": "prog",
+      "kind": "single",
+      "releaseDate": "2026-12-16",
+      "sourceName": "Metal Kaoz",
+      "sourceUrl": "https://www.metalkaoz.com/metal-news/33149-serenity-share-lucretia-s-fall-music-video",
+      "summary": "Symphonic metal; single com clipe pela Napalm Records.",
+      "title": "Lucretia's Fall",
+      "videoId": "EB-L4PaaVro"
+    },
+    {
+      "band": "Mar de Grises",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-16",
+      "sourceName": "Season of Mist",
+      "sourceUrl": "https://www.season-of-mist.com/news/mar-de-grises-2026-12-16/",
+      "summary": "Death-doom progressivo chileno; single com clipe, álbum The Shapes of Meaning previsto para fevereiro de 2027.",
+      "title": "The Source of Will",
+      "videoId": "6mw0iLJTh9s"
+    },
+    {
+      "band": "Kalt Vindur",
+      "title": "Ataraxia",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-16",
+      "videoId": "4kZMhRsJyiE",
+      "sourceName": "mhf-mag.com",
+      "sourceUrl": "https://mhf-mag.com/kalt-vindur-dream-with-eyes-open-in-new-video-ataraxia/",
+      "summary": "Banda polonesa de black metal; vídeo de faixa do álbum “The Void of Time”, lançado pela The Circle Music."
+    },
+    {
+      "band": "Seven Kingdoms",
+      "genre": "heavy",
+      "kind": "single",
+      "releaseDate": "2026-12-15",
+      "sourceName": "Decibel Magazine",
+      "sourceUrl": "https://www.decibelmagazine.com/2026/12/15/video-premiere-seven-kingdoms-five-tones/",
+      "summary": "Power metal americano; single com clipe, álbum previsto para janeiro de 2027.",
+      "title": "Five Tones",
+      "videoId": "gOYS0WVtudM"
     },
     {
       "band": "Psalm",
@@ -180,6 +422,171 @@
       "summary": "Banda finlandesa de metal progressivo; vídeo de faixa do álbum “Unframed”."
     },
     {
+      "band": "Nightmare Chronicles",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-13",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single natalino de death/power metal melódico com solo convidado do guitarrista brasileiro Michel Oliveira.",
+      "title": "Carol of the Forgotten",
+      "videoId": "53MrGxjyzJk"
+    },
+    {
+      "band": "Crisalide",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-12",
+      "sourceName": "Music Existence",
+      "sourceUrl": "https://musicexistence.com/2026/12/12/crisalide-release-new-single-and-video-zombieland/",
+      "summary": "Thrash/death metal italiano; single com clipe oficial pela My Kingdom Music.",
+      "title": "Zombieland",
+      "videoId": "ay85EmgD6AY"
+    },
+    {
+      "band": "Bleak Existence",
+      "genre": "doom",
+      "kind": "clipe",
+      "releaseDate": "2026-12-12",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Sludge/doom metal; clipe oficial de faixa do EP Null, pela Rough Edges.",
+      "title": "Depleted",
+      "videoId": "CeW97MvhrvQ"
+    },
+    {
+      "band": "Void Sector Zero",
+      "title": "Dead Space Enigma",
+      "genre": "thrash",
+      "kind": "album",
+      "releaseDate": "2026-12-11",
+      "videoId": "EBt9dhr5D_0",
+      "sourceName": "www.stormblastmag.com",
+      "sourceUrl": "https://www.stormblastmag.com/post/void-sector-zero-premiere-debut-album-dead-space-enigma-ahead-of-official-release",
+      "summary": "Trio de thrash técnico progressivo; álbum de estreia lançado pela Season of Mist."
+    },
+    {
+      "band": "VHS",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single de death metal com clipe oficial lançado em dezembro.",
+      "title": "For the Horror of Love",
+      "videoId": "j2LLuLUM6io"
+    },
+    {
+      "band": "Vanthory",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-11-vanthory-unveil-desecration-of-a-spirit-video/",
+      "summary": "Blackened death metal; clipe do EP Perpetual Tales of Infernal Darkness, lançado em 18/12.",
+      "title": "Desecration of a Spirit",
+      "videoId": "bi6LPeyOOnc"
+    },
+    {
+      "band": "Vallendusk",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Single de black metal atmosférico lançado pela Solistitium.",
+      "title": "The Silent Pursuit",
+      "videoId": "RGVV2pK3hoc"
+    },
+    {
+      "band": "Sailor Hunter",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-11-sailor-hunter-collide-in-a-new-official-video/",
+      "summary": "Metalcore sueco; single com clipe oficial.",
+      "title": "Collide",
+      "videoId": "iiybYk5FcOA"
+    },
+    {
+      "band": "Ryujin",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Metal japonês; clipe oficial da regravação de 2026, do álbum homônimo.",
+      "title": "Black Bride",
+      "videoId": "TikVazrpScA"
+    },
+    {
+      "band": "Repugnance",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-11",
+      "sourceName": "The MetalList",
+      "sourceUrl": "http://TheMetalList.com/en/news/2026/12/repugnance-festering-gore-video/",
+      "summary": "Death metal/grindcore; primeiro single com clipe, álbum Death Or Misery previsto para fevereiro de 2027.",
+      "title": "Festering Gore",
+      "videoId": "Yrmbue4wqXM"
+    },
+    {
+      "band": "Phantom",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Power metal americano; single de retorno com clipe oficial pela metalloscope-music.",
+      "title": "Feed The Beast",
+      "videoId": "1jPt1aqDMew"
+    },
+    {
+      "band": "Nordjevel",
+      "title": "Damnous",
+      "genre": "black",
+      "kind": "album",
+      "releaseDate": "2026-12-11",
+      "videoId": "jp31ALedgWQ",
+      "sourceName": "metalgigs.us",
+      "sourceUrl": "https://metalgigs.us/wire/nordjevel-release-fourth-album-damnous/",
+      "summary": "Quarto álbum da banda, primeiro pela Season of Mist; vídeo do single “Unbound In Death”."
+    },
+    {
+      "band": "March Of Scylla",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Metal progressivo francês; single com clipe oficial.",
+      "title": "The Complaint Of Echo",
+      "videoId": "waDxTIdLwq0"
+    },
+    {
+      "band": "Holy Dragons",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Heavy/power metal; single natalino com clipe oficial.",
+      "title": "Christmas Star",
+      "videoId": "nz_tQRg5G3Y"
+    },
+    {
+      "band": "Hollow Front",
+      "genre": "metalcore",
+      "kind": "album",
+      "releaseDate": "2026-12-11",
+      "sourceName": "MoshStar",
+      "sourceUrl": "https://moshstar.com/artists/hollow-front/music/hollow-front-reflection-obsession/",
+      "summary": "Metalcore; clipe do álbum No Love Without Despair, lançado em 11/12.",
+      "title": "Reflection, Obsession",
+      "videoId": "I-QriPtDP-I"
+    },
+    {
       "band": "Hellcowboys",
       "title": "Renew, Reborn, Return",
       "genre": "doom",
@@ -189,6 +596,50 @@
       "sourceName": "doomed-nation.com",
       "sourceUrl": "https://doomed-nation.com/hellcowboys-release-new-full-length-album-renew-reborn-return-out-today-via-octopus-rising-argonauta-records/",
       "summary": "Terceiro álbum da banda italiana de groove/stoner metal, pela Octopus Rising/Argonauta Records."
+    },
+    {
+      "band": "Green Poison",
+      "genre": "doom",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Stoner/doom metal psicodélico; clipe oficial de faixa do álbum homônimo de estreia.",
+      "title": "John Stone",
+      "videoId": "eQE-H9g7slI"
+    },
+    {
+      "band": "Embrio",
+      "genre": "thrash",
+      "kind": "clipe",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Na Lata",
+      "sourceUrl": "https://metalnalata.com.br/embrio-lanca-videoclipe-de-drones-com-participacao-especial-de-ales-riedel-do-crippled-fingers/",
+      "summary": "Groove/thrash brasileiro; clipe com participação de Aleš Riedel (Crippled Fingers).",
+      "title": "Drones",
+      "videoId": "sC70jR8ua88"
+    },
+    {
+      "band": "Dust Bolt",
+      "genre": "thrash",
+      "kind": "single",
+      "releaseDate": "2026-12-11",
+      "sourceName": "MoshStar",
+      "sourceUrl": "https://moshstar.com/artists/dust-bolt/music/dust-bolt-my-monkey-mind/",
+      "summary": "Thrash metal alemão; single avulso com clipe oficial.",
+      "title": "My Monkey Mind",
+      "videoId": "CLRPLTqrV2A"
+    },
+    {
+      "band": "Doro",
+      "genre": "heavy",
+      "kind": "album",
+      "releaseDate": "2026-12-11",
+      "sourceName": "Metal Kaoz",
+      "sourceUrl": "https://www.metalkaoz.com/metal-news/33132-doro-releases-fight-like-a-lion-official-video-wild-at-heart-album-out-now",
+      "summary": "Heavy metal alemão; clipe do álbum Wild At Heart, lançado em 11/12.",
+      "title": "Fight Like A Lion",
+      "videoId": "cbDqpuqA_Qk"
     },
     {
       "band": "Canubis",
@@ -213,26 +664,147 @@
       "summary": "Banda da Carolina do Norte de death metal melódico; vídeo do single “Get Fukt”, álbum pela Napalm Records."
     },
     {
-      "band": "Nordjevel",
-      "title": "Damnous",
-      "genre": "black",
-      "kind": "album",
-      "releaseDate": "2026-12-11",
-      "videoId": "jp31ALedgWQ",
-      "sourceName": "metalgigs.us",
-      "sourceUrl": "https://metalgigs.us/wire/nordjevel-release-fourth-album-damnous/",
-      "summary": "Quarto álbum da banda, primeiro pela Season of Mist; vídeo do single “Unbound In Death”."
+      "band": "The Hunt",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-10",
+      "sourceName": "See Rock Live",
+      "sourceUrl": "https://seerocklive.com/the-hunt-onslaught-official-video-review/",
+      "summary": "Death metal melódico; single com clipe, EP de estreia previsto para fevereiro de 2027.",
+      "title": "Onslaught",
+      "videoId": "58M5u4JCwVw"
     },
     {
-      "band": "Void Sector Zero",
-      "title": "Dead Space Enigma",
-      "genre": "thrash",
-      "kind": "album",
-      "releaseDate": "2026-12-11",
-      "videoId": "EBt9dhr5D_0",
-      "sourceName": "www.stormblastmag.com",
-      "sourceUrl": "https://www.stormblastmag.com/post/void-sector-zero-premiere-debut-album-dead-space-enigma-ahead-of-official-release",
-      "summary": "Trio de thrash técnico progressivo; álbum de estreia lançado pela Season of Mist."
+      "band": "Patriarchs in Black",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-10",
+      "sourceName": "OnlyMetal",
+      "sourceUrl": "https://onlymetal.news/patriarchs-in-black-world-standing-still/",
+      "summary": "Doom metal; single com clipe, álbum To Serve Man previsto para janeiro de 2027.",
+      "title": "World Standing Still",
+      "videoId": "6RRWo5WOwvw"
+    },
+    {
+      "band": "The Word Alive",
+      "genre": "metalcore",
+      "kind": "single",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Spinefarm",
+      "sourceUrl": "https://www.spinefarm.com/680/news/metalcore-titans-the-word-alive-sign-to-spinefarm-unleash-new-single-lethal-dose",
+      "summary": "Metalcore; single com clipe marcando a estreia na Spinefarm.",
+      "title": "Lethal Dose",
+      "videoId": "YpOULRBqLAU"
+    },
+    {
+      "band": "Silent Planet",
+      "genre": "metalcore",
+      "kind": "single",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Distorted Sound",
+      "sourceUrl": "https://distortedsoundmag.com/silent-planet-release-new-music-video-for-magnolia/",
+      "summary": "Progressive metalcore atmosférico; single com clipe pela Pure Noise Records.",
+      "title": "Magnolia",
+      "videoId": "Dyacl6crxi0"
+    },
+    {
+      "band": "Secret Rule",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-09-secret-rule-release-labyrinth-video-ahead-of-february-album/",
+      "summary": "Metal sinfônico italiano; single com clipe oficial, de álbum previsto para fevereiro de 2027.",
+      "title": "Labyrinth",
+      "videoId": "vOhPr4krv2M"
+    },
+    {
+      "band": "Leo Jiménez",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Heavy metal espanhol; clipe oficial lançado pela Maldito Records.",
+      "title": "Serpientes",
+      "videoId": "MnPVpptTPfo"
+    },
+    {
+      "band": "Imaginature",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Power metal sinfônico polonês; vídeo oficial do single com imagens ao vivo.",
+      "title": "Keys to the Mystery",
+      "videoId": "lUOQZexOv5Y"
+    },
+    {
+      "band": "Dissect The Masses",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Kronos Mortus News",
+      "sourceUrl": "https://kronosmortusnews.com/2026/12/09/dissect-the-masses-through-the-shallows-of-the-wretched/",
+      "summary": "Blackened technical death metal; clipe do álbum de estreia A Vile Disfigurement, lançado em 11/12.",
+      "title": "Through The Shallows Of The Wretched",
+      "videoId": "DmkJDa_Jp08"
+    },
+    {
+      "band": "Delain",
+      "genre": "prog",
+      "kind": "single",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-09-delain-release-forsaken-flame-video-ahead-of-lyra/",
+      "summary": "Symphonic/melodic metal; single com clipe e participação de Fabienne Erni.",
+      "title": "Forsaken Flame",
+      "videoId": "PJn1auZAhvg"
+    },
+    {
+      "band": "Burial Oath",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Black metal sinfônico; single com clipe oficial.",
+      "title": "A Map of Desire; Etched in Fleeting Crimson",
+      "videoId": "SSOtPJoU_xY"
+    },
+    {
+      "band": "Body Prison",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Lambgoat",
+      "sourceUrl": "https://lambgoat.com/news/56278/body-prison-release-excess-in-avarice-official-music-video/",
+      "summary": "Deathcore; clipe do EP A Waste Of Good Suffering.",
+      "title": "Excess In Avarice",
+      "videoId": "PHLqJs7ph5I"
+    },
+    {
+      "band": "Amethyst Owl",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-09",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Black metal atmosférico/melódico; clipe oficial de faixa do álbum Stargazer.",
+      "title": "Hope Loather",
+      "videoId": "McZC7H7VK1U"
+    },
+    {
+      "band": "Nightfall",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-08",
+      "sourceName": "Season of Mist",
+      "sourceUrl": "https://season-of-mist.com/news/nightfall-2026-12-08/",
+      "summary": "Blackened death metal grego; single avulso com clipe pelos 30 anos da gravadora.",
+      "title": "Season Of Mist",
+      "videoId": "PTtybx7JYxE"
     },
     {
       "band": "Ivory Gates",
@@ -246,15 +818,103 @@
       "summary": "Banda brasileira de metal progressivo, de Piracicaba; single e vídeo pela Green Bronto Records."
     },
     {
-      "band": "Doomnezeu",
-      "title": "Dați drumul la cer",
-      "genre": "doom",
-      "kind": "album",
+      "band": "Blood Incantation",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-08",
+      "sourceName": "Chaoszine",
+      "sourceUrl": "https://chaoszine.net/blood-incantation-release-official-video-for-meticulous-soul-devourment/",
+      "summary": "Death metal cósmico; clipe novo para a reedição de 10 anos de Starspawn, lançada em 11/12.",
+      "title": "Meticulous Soul Devourment",
+      "videoId": "K0zpfyfuWHI"
+    },
+    {
+      "band": "Granitader",
+      "genre": "black",
+      "kind": "clipe",
+      "releaseDate": "2026-12-07",
+      "sourceName": "PitStop Metal",
+      "sourceUrl": "https://www.pitstopmetal.com/en/news/granitader-announce-zwischen-natur-und-mensch-album-release",
+      "summary": "Black melódico/pagan; clipe do álbum Zwischen Natur und Mensch, lançado em 19/12.",
+      "title": "Fern der Heimat",
+      "videoId": "vMoQr8W9crs"
+    },
+    {
+      "band": "Atoll",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-07",
+      "sourceName": "Lambgoat",
+      "sourceUrl": "https://lambgoat.com/news/56248/atoll-premiere-new-single-the-clowning-and-music-video/",
+      "summary": "Slamming brutal death metal; single com clipe, álbum Death Roll Party 9000 previsto para janeiro de 2027.",
+      "title": "The Clowning",
+      "videoId": "Irv-XuqkNRA"
+    },
+    {
+      "band": "Reckless Reapers",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-05",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Heavy metal tradicional mexicano; vídeo ao vivo oficial da faixa-título do álbum de estreia.",
+      "title": "Forces of the Night",
+      "videoId": "xWoUMzdyxps"
+    },
+    {
+      "band": "Invading Chapel",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-05",
+      "sourceName": "Side-Line",
+      "sourceUrl": "https://www.side-line.com/invading-chapel-dark-christ-30th/",
+      "summary": "Gothic/doom; regravação de 30 anos lançada como single com clipe.",
+      "title": "Dark Christ",
+      "videoId": "agKZr8n92TM"
+    },
+    {
+      "band": "Ybra",
+      "genre": "death",
+      "kind": "clipe",
       "releaseDate": "2026-12-04",
-      "videoId": "FH0Wd4f_gWY",
-      "sourceName": "doomed-nation.com",
-      "sourceUrl": "https://doomed-nation.com/romanian-doom-metal-band-doomnezeu-stream-their-new-full-length-album-dati-drumul-la-cer-out-now-via-wormholedeath-records/",
-      "summary": "Banda romena de doom metal; álbum lançado pela Wormholedeath Records."
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Death metal; single com clipe oficial, de álbum previsto para fevereiro de 2027.",
+      "title": "Schlachte und Verrotte",
+      "videoId": "c2LqfA-JISQ"
+    },
+    {
+      "band": "Vandaal",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Doomed Nation",
+      "sourceUrl": "https://doomed-nation.com/romanian-stoner-groove-metal-band-vandaal-premiere-new-single-and-music-video-breathe-feat-grepy-sjs/",
+      "summary": "Stoner/groove romeno; single com clipe e participação de Grepy.",
+      "title": "Breathe",
+      "videoId": "9ru5UvQHtWI"
+    },
+    {
+      "band": "Untu",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "No Clean Singing",
+      "sourceUrl": "https://www.nocleansinging.com/2026/12/04/an-ncs-video-premiere-untu-only-to-fall/",
+      "summary": "Death/thrash experimental com gamelan javanês; clipe em premiere autorizada, do EP Yet, I Smile.",
+      "title": "Only to Fall",
+      "videoId": "JTzeh-qm7Qc"
+    },
+    {
+      "band": "Trivan",
+      "genre": "black",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Toxic Metal Zine",
+      "sourceUrl": "https://www.toxicmetalzine.com/post/croatian-black-metal-trivan-unleashes-new-music-video-flowers-for-the-dead-from-upcoming-debut-alb",
+      "summary": "Black metal atmosférico croata; single com clipe, álbum Eternal Shore previsto para março de 2027.",
+      "title": "Flowers for the Dead",
+      "videoId": "4y4EiTZt2S0"
     },
     {
       "band": "Torture of Hypocrisy",
@@ -268,6 +928,149 @@
       "summary": "Banda polonesa de industrial/groove/death metal; single que antecede “Cosmocratus”, previsto para janeiro de 2027."
     },
     {
+      "band": "Till Lindemann",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "BraveWords",
+      "sourceUrl": "https://bravewords.com/news/rammstein-frontman-till-lindemann-releases-new-single-video-ohne-sex/",
+      "summary": "Industrial metal; single solo do vocalista do Rammstein, com clipe oficial.",
+      "title": "Ohne Sex",
+      "videoId": "uxTWLN_sFus"
+    },
+    {
+      "band": "Snakebyte",
+      "genre": "thrash",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Heavy/thrash metal polonês; clipe oficial de faixa do álbum Progenitor.",
+      "title": "We Are Rome",
+      "videoId": "WaKmiqChtpk"
+    },
+    {
+      "band": "Shaman",
+      "genre": "prog",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Never Die",
+      "sourceUrl": "https://metalneverdie.com.br/shaman-lanca-when-forever-comes-com-thiago-bianchi-e-luis-mariutti",
+      "summary": "Power/progressive metal brasileiro; single com clipe, com Thiago Bianchi e Luis Mariutti.",
+      "title": "When Forever Comes",
+      "videoId": "0xddGIPHENI"
+    },
+    {
+      "band": "Odyn",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Viking/melodic death metal; single natalino com clipe oficial.",
+      "title": "The Twelve Legions of the Nutcracker Army",
+      "videoId": "7l8glq5788Q"
+    },
+    {
+      "band": "Oceans Ate Alaska",
+      "genre": "metalcore",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Distorted Sound",
+      "sourceUrl": "https://distortedsoundmag.com/oceans-ate-alaska-release-new-music-video-for-manifest-misery/",
+      "summary": "Progressive metalcore; single com clipe oficial.",
+      "title": "Manifest Misery",
+      "videoId": "RJjG7Mpuw5g"
+    },
+    {
+      "band": "Normandie",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Metalcore sueco; single com clipe oficial, de EP previsto para 2027.",
+      "title": "Black & Blue",
+      "videoId": "b2b7gzfdy4s"
+    },
+    {
+      "band": "Kingcrown",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Asher Media",
+      "sourceUrl": "https://ashermediarelations.com/tag/moonfall/",
+      "summary": "Heavy/power melódico francês; clipe oficial do álbum Moonfall.",
+      "title": "Back To The 80's",
+      "videoId": "GTezx0L7g1w"
+    },
+    {
+      "band": "Humankind",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Clipe oficial do single lançado pela banda em parceria com a ROAR.",
+      "title": "Perfect World",
+      "videoId": "KHxozWhzAN0"
+    },
+    {
+      "band": "Holy Moses",
+      "genre": "thrash",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Thrash metal alemão; clipe oficial da versão acústica do single Countess Bathory/Panic, pela Fireflash Records.",
+      "title": "Panic (Acoustic)",
+      "videoId": "usbKAVaPNgw"
+    },
+    {
+      "band": "Henrik Palm",
+      "genre": "outros",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Clipe oficial de faixa do álbum Idiot Plot, lançado pela Svart Records.",
+      "title": "I Wanna Be Your Dork",
+      "videoId": "c3JA3xWDMF8"
+    },
+    {
+      "band": "Fathom",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Deathcore norte-americano; faixa-título do EP lançado em dezembro.",
+      "title": "A Product Of Violence",
+      "videoId": "fixW5kLuIhY"
+    },
+    {
+      "band": "Enemy Inside",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Distorted Sound",
+      "sourceUrl": "https://distortedsoundmag.com/enemy-inside-release-new-music-video-for-monster/",
+      "summary": "Metal moderno alemão; clipe oficial do single lançado pela Reigning Phoenix Music.",
+      "title": "Monster",
+      "videoId": "pnOLIqyWwHY"
+    },
+    {
+      "band": "Doomnezeu",
+      "title": "Dați drumul la cer",
+      "genre": "doom",
+      "kind": "album",
+      "releaseDate": "2026-12-04",
+      "videoId": "FH0Wd4f_gWY",
+      "sourceName": "doomed-nation.com",
+      "sourceUrl": "https://doomed-nation.com/romanian-doom-metal-band-doomnezeu-stream-their-new-full-length-album-dati-drumul-la-cer-out-now-via-wormholedeath-records/",
+      "summary": "Banda romena de doom metal; álbum lançado pela Wormholedeath Records."
+    },
+    {
       "band": "Dead Signal",
       "title": "Plastic Eden",
       "genre": "metalcore",
@@ -279,15 +1082,103 @@
       "summary": "Projeto italiano de metalcore/nu metal; single acompanhado de videoclipe oficial."
     },
     {
-      "band": "Bullet-Proof",
-      "title": "Scorpion",
-      "genre": "thrash",
+      "band": "Brec Destroyer",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-04",
+      "sourceName": "Eternal Terror",
+      "sourceUrl": "https://eternal-terror.com/2026/12/07/brec-destroyer-new-video-out/",
+      "summary": "Deathcore croata com participação do guitarrista Cory Thunderlick.",
+      "title": "Hit 'Em",
+      "videoId": "wsH83IuIpR4"
+    },
+    {
+      "band": "Alterium",
+      "genre": "heavy",
+      "kind": "single",
+      "releaseDate": "2026-12-04",
+      "sourceName": "FemMetal",
+      "sourceUrl": "https://femmetal.rocks/2026/12/04/alterium-release-new-new-single-and-video-for-of-ice-and-snow/",
+      "summary": "Power metal melódico italiano; single com clipe, álbum previsto para maio de 2027.",
+      "title": "Of Ice and Snow",
+      "videoId": "OQHDhIgJvls"
+    },
+    {
+      "band": "The Halo Effect",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Nuclear Blast",
+      "sourceUrl": "https://www.nuclearblast.com/blogs/news/the-halo-effect-announce-new-album-the-sum-of-us",
+      "summary": "Death metal melódico; single com clipe, álbum The Sum Of Us previsto para fevereiro de 2027.",
+      "title": "Mechanism Of Loss",
+      "videoId": "8iXe4E3_Ju0"
+    },
+    {
+      "band": "Savage Lands",
+      "genre": "death",
       "kind": "clipe",
       "releaseDate": "2026-12-03",
-      "videoId": "wMCLlxUxIa8",
-      "sourceName": "screamermagazine.com",
-      "sourceUrl": "https://screamermagazine.com/press-releases/watch-bullet-proof-premiere-official-music-video-for-new-single-scorpion/",
-      "summary": "Banda italiana de heavy/thrash metal formada em 2014; novo single acompanhado de videoclipe oficial."
+      "sourceName": "New Noise Magazine",
+      "sourceUrl": "https://newnoisemagazine.com/news-savage-lands-release-new-single-blind-architects/",
+      "summary": "Clipe oficial do single lançado pela Reigning Phoenix Music.",
+      "title": "Blind Architects",
+      "videoId": "bp0u-O5MwoY"
+    },
+    {
+      "band": "Sangue de Bode",
+      "genre": "black",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Metal Never Die",
+      "sourceUrl": "https://metalneverdie.com.br/sangue-de-bode-lanca-republica-narcoevangelica-e-transforma-contestacao-em-musica",
+      "summary": "Metal extremo brasileiro do Rio de Janeiro; single com clipe lançado em 07/12.",
+      "title": "República Narcoevangélica",
+      "videoId": "mPW6yktNFN4"
+    },
+    {
+      "band": "Radien",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "FrontView Magazine",
+      "sourceUrl": "https://frontview-magazine.be/en/article/radien-unleash-cosmic-visions-with-new-unenharmaa-official-video",
+      "summary": "Doom experimental/atmosférico; single com clipe, álbum Tuntematon previsto para o início de 2027.",
+      "title": "Unenharmaa",
+      "videoId": "Fth6lFlZFdU"
+    },
+    {
+      "band": "Onyxsin",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-03-onyxsin-releases-sin-city-video/",
+      "summary": "Death metal melódico com groove, da Alemanha; clipe oficial do single.",
+      "title": "Sin City",
+      "videoId": "VWrd-EXogU8"
+    },
+    {
+      "band": "Numento",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-03-numento-release-crown-of-malevolence-ep-and-unveil-miasma-video/",
+      "summary": "Death metal melódico finlandês; vídeo ao vivo oficial divulgado junto ao EP Crown of Malevolence.",
+      "title": "Miasma",
+      "videoId": "YjqJ3QCYhpg"
+    },
+    {
+      "band": "Novelty",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Insane Blog",
+      "sourceUrl": "https://www.insaneblog.net/2026/12/novelty-confront-inner-turmoil-with-new.html",
+      "summary": "Metalcore melódico grego; clipe oficial do single lançado pela banda.",
+      "title": "Remorse",
+      "videoId": "CoVevpoFqR0"
     },
     {
       "band": "New Budapest",
@@ -301,6 +1192,116 @@
       "summary": "Banda polonesa de stoner/doom, de Łódź; álbum com stream oficial completo."
     },
     {
+      "band": "Mastodon",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Blabbermouth",
+      "sourceUrl": "https://blabbermouth.net/news/mastodon-releases-studio-cover-of-black-sabbaths-supernaut-in-honor-of-ozzy-osbournes-birthday",
+      "summary": "Visualizer animado oficial do cover de Black Sabbath, lançado em homenagem ao aniversário de Ozzy Osbourne.",
+      "title": "Supernaut",
+      "videoId": "mOtX8muBWZ0"
+    },
+    {
+      "band": "Lucid Grave",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-03-lucid-grave-release-desert-boys-ahead-of-copenhagen-album-show/",
+      "summary": "Doom/goth psicodélico; single com clipe, álbum Nightblade previsto para janeiro de 2027.",
+      "title": "Desert Boys",
+      "videoId": "ZPQCRzOrypE"
+    },
+    {
+      "band": "Lifesick",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "The Metallist",
+      "sourceUrl": "https://themetallist.com/en/news/2026/12/lifesick-no-bark-all-bite-single/",
+      "summary": "Metalcore dinamarquês; clipe oficial do single lançado pela Metal Blade Records.",
+      "title": "No Bark, All Bite",
+      "videoId": "tgyxJTPps-M"
+    },
+    {
+      "band": "Ingested",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Metal Underground",
+      "sourceUrl": "http://www.metalunderground.com/news/details.cfm?newsid=162613",
+      "summary": "Deathcore/slam; single com clipe marcando a estreia do vocalista Adam Mercer.",
+      "title": "Concrete Casket",
+      "videoId": "YvlIPANVfIU"
+    },
+    {
+      "band": "IANWILL",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-04-ianwill-release-once-a-sun-with-official-video/",
+      "summary": "Clipe oficial do single lançado pela banda em dezembro de 2026.",
+      "title": "Once, A Sun",
+      "videoId": "zNZak3iS7vw"
+    },
+    {
+      "band": "Hate World Hero",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Only Metal",
+      "sourceUrl": "https://onlymetal.news/hate-world-hero-the-beginning/",
+      "summary": "Heavy metal melódico finlandês; primeiro clipe oficial da banda, do álbum de estreia The Beginning, previsto para 2027 pela Inverse Records.",
+      "title": "Apocalyptic Rain",
+      "videoId": "Dyn-yusg7Pk"
+    },
+    {
+      "band": "HANABIE.",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Metal Injection",
+      "sourceUrl": "https://metalinjection.net/new-music/watch-hanabie-has-a-perfect-matcha-day-in-their-new-video",
+      "summary": "Metalcore japonês; clipe oficial de faixa do álbum UMAMI.",
+      "title": "Perfect Matcha Day",
+      "videoId": "eig2a9sGQJ0"
+    },
+    {
+      "band": "Gates of Ishtar",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "MHF Mag",
+      "sourceUrl": "https://mhf-mag.com/gates-of-ishtar-release-next-new-single-still-life/",
+      "summary": "Death metal melódico sueco; clipe oficial do single lançado pela The Circle Music.",
+      "title": "Still Life",
+      "videoId": "rAa2NVtdteM"
+    },
+    {
+      "band": "Demoniac",
+      "genre": "thrash",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Arctic Metal",
+      "sourceUrl": "https://arcticmetal.no/content/news/demoniac-new-album-el-lado-oscuro-de-la-rosa-out-january-29th-2027-via-high-roller-records",
+      "summary": "Thrash metal chileno; clipe oficial da faixa-título do álbum previsto para janeiro de 2027 pela High Roller Records.",
+      "title": "El Lado Oscuro de la Rosa",
+      "videoId": "cngX9OdOdmQ"
+    },
+    {
+      "band": "Currents",
+      "genre": "metalcore",
+      "kind": "single",
+      "releaseDate": "2026-12-03",
+      "sourceName": "See Rock Live",
+      "sourceUrl": "https://seerocklive.com/currents-lost-official-music-video-review/",
+      "summary": "Metalcore; single com clipe oficial pela Rise Records.",
+      "title": "Lost",
+      "videoId": "6cyC2IdjXJc"
+    },
+    {
       "band": "Cry Of The Nile",
       "title": "Via Ad Nihilum",
       "genre": "death",
@@ -312,6 +1313,61 @@
       "summary": "Banda polonesa de death metal; álbum de estreia com stream completo."
     },
     {
+      "band": "Crownshift",
+      "genre": "death",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Nuclear Blast",
+      "sourceUrl": "https://www.nuclearblast.com/blogs/news/crownshift-release-video-for-new-single-the-shadows-we-buried",
+      "summary": "Death metal melódico finlandês; clipe oficial do single lançado pela Nuclear Blast.",
+      "title": "The Shadows We Buried",
+      "videoId": "MwSE5PJSDrA"
+    },
+    {
+      "band": "Charlotte Wessels' The Obsession",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Metal Kaoz",
+      "sourceUrl": "https://www.metalkaoz.com/metal-news/33114-charlotte-wessels-the-obsession-release-weeping-madonna-single-music-video",
+      "summary": "Clipe oficial do single do projeto de Charlotte Wessels, lançado pela Napalm Records.",
+      "title": "Weeping Madonna",
+      "videoId": "OHVGdnaaL7A"
+    },
+    {
+      "band": "Calva Louise",
+      "genre": "outros",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Chaoszine",
+      "sourceUrl": "https://chaoszine.net/calva-louise-continue-their-cinematic-storyline-with-new-single-chains/",
+      "summary": "Clipe oficial do single lançado pela Mascot Records, seguindo a narrativa cinematográfica da banda.",
+      "title": "Chains",
+      "videoId": "w2RX8z3Zh6o"
+    },
+    {
+      "band": "Bullet-Proof",
+      "title": "Scorpion",
+      "genre": "thrash",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "videoId": "wMCLlxUxIa8",
+      "sourceName": "screamermagazine.com",
+      "sourceUrl": "https://screamermagazine.com/press-releases/watch-bullet-proof-premiere-official-music-video-for-new-single-scorpion/",
+      "summary": "Banda italiana de heavy/thrash metal formada em 2014; novo single acompanhado de videoclipe oficial."
+    },
+    {
+      "band": "Astral Experience",
+      "genre": "metalcore",
+      "kind": "clipe",
+      "releaseDate": "2026-12-03",
+      "sourceName": "Only Metal",
+      "sourceUrl": "https://onlymetal.news/astral-experience-versus/",
+      "summary": "Metalcore progressivo espanhol; clipe oficial do single lançado pela Art Gates Records.",
+      "title": "Versus",
+      "videoId": "R8QvBtpgNOs"
+    },
+    {
       "band": "Wind Wraith",
       "title": "A Winter's Requiem",
       "genre": "heavy",
@@ -321,6 +1377,127 @@
       "sourceName": "",
       "sourceUrl": "",
       "summary": "Single de heavy/power metal do álbum “The Devil's Songbook”, com lyric video oficial."
+    },
+    {
+      "band": "Wargasm",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-02-wargasm-unveils-right-to-remain-violent-and-releases-violence/",
+      "summary": "Electro nu-metal; single com clipe oficial.",
+      "title": "Violence",
+      "videoId": "kfNG48ffkvw"
+    },
+    {
+      "band": "The Great Sea",
+      "genre": "black",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Grimm Gent",
+      "sourceUrl": "https://www.grimmgent.com/the-great-sea-reveal-second-video-and-single-meadow-of-broken-horses-from-upcoming-album/",
+      "summary": "Black atmosférico com participação de Azathoth (Gràb); single do álbum Silent Feeble Cries, previsto para janeiro de 2027.",
+      "title": "Meadow of Broken Horses",
+      "videoId": "YWvwCKDznc4"
+    },
+    {
+      "band": "Opium Lord",
+      "genre": "doom",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Doomed Nation",
+      "sourceUrl": "https://doomed-nation.com/uk-sludge-metal-band-opium-lord-unleash-new-single-beauty-school-dropout-details-of-forthcoming-album-leeching-out-in-2027-via-human-worth/",
+      "summary": "Sludge/doom britânico; single com clipe, álbum Leeching previsto para fevereiro de 2027.",
+      "title": "Beauty School Dropout",
+      "videoId": "tu1yEzxlRNA"
+    },
+    {
+      "band": "Legion of the Damned",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Distorted Sound",
+      "sourceUrl": "https://distortedsoundmag.com/legion-of-the-damned-announce-new-album-defiant-resurrection/",
+      "summary": "Death/thrash holandês; primeiro single com clipe, álbum Defiant Resurrection previsto para abril de 2027.",
+      "title": "Vampyr",
+      "videoId": "LFsOHQw55C4"
+    },
+    {
+      "band": "Heilung",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Season of Mist",
+      "sourceUrl": "http://season-of-mist.com/news/heilung-2026-12-02/",
+      "summary": "Folk ritualístico; single com clipe, álbum Sagas lançado em 11/12.",
+      "title": "Slagt",
+      "videoId": "8TbB105VxwQ"
+    },
+    {
+      "band": "HAGANE",
+      "genre": "heavy",
+      "kind": "clipe",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Rokku Sokuho",
+      "sourceUrl": "https://www.rokku-sokuho.com/hagane-oto-no-naru-hou-e-music-video/",
+      "summary": "Heavy/power metal japonês; clipe oficial de faixa do álbum Through the Night.",
+      "title": "Oto no Naru Hou e",
+      "videoId": "vDAkba36Kuc"
+    },
+    {
+      "band": "Faces of Death",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Mundo Metal",
+      "sourceUrl": "https://www.mundometalbr.com/faces-of-death-lanca-primeiro-single-pela-combat-records-e-aborda-violencia-familiar-em-blood-on-their-hands/",
+      "summary": "Death/thrash brasileiro; primeiro single pela Combat Records, com clipe oficial.",
+      "title": "Blood On Their Hands",
+      "videoId": "K46suICoC4c"
+    },
+    {
+      "band": "Dämonik",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "Goddess Metal",
+      "sourceUrl": "https://goddessmetal.com/news/2026-12-02-damonik-join-lifeforce-records-and-release-beneath-your-grace/",
+      "summary": "Blackened death metal; single de estreia na Lifeforce Records, com clipe oficial.",
+      "title": "Beneath Your Grace",
+      "videoId": "3IGJ3Jbqif8"
+    },
+    {
+      "band": "Apolinara",
+      "genre": "outros",
+      "kind": "single",
+      "releaseDate": "2026-12-02",
+      "sourceName": "FemMetal",
+      "sourceUrl": "https://femmetal.rocks/2026/12/03/apolinara-mirror-mirror-new-single/",
+      "summary": "Gothic sinfônico; single com clipe oficial.",
+      "title": "Mirror Mirror",
+      "videoId": "tc6eQyTw0xw"
+    },
+    {
+      "band": "Mnemocide",
+      "genre": "death",
+      "kind": "single",
+      "releaseDate": "2026-12-01",
+      "sourceName": "Gryphon Metal",
+      "sourceUrl": "https://gryphonmetal.ch/latest-news-selected-by-gryphonmetal/",
+      "summary": "Death metal; single com clipe, álbum Kingdom of Filth previsto para janeiro de 2027.",
+      "title": "Die",
+      "videoId": "t74CAAITEvY"
+    },
+    {
+      "band": "King Gizzard & the Lizard Wizard",
+      "genre": "prog",
+      "kind": "clipe",
+      "releaseDate": "2026-12-01",
+      "sourceName": "Metal Archives",
+      "sourceUrl": "https://www.metal-archives.com/search/advanced/?searchString=&type=",
+      "summary": "Clipe oficial da faixa do álbum Entropy, lançado em 04/12.",
+      "title": "Angel",
+      "videoId": "C0ZnUBdl9Vc"
     }
   ]
 }
