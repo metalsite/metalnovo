@@ -22,16 +22,18 @@ Site ao vivo: https://metalsite.github.io/metalnovo/
 ## Coleta atual
 
 - Data: 22 de dezembro de 2026
-- Lançamentos: 136 (37 na semana, 136 no mês)
-- Origem: 29 da coleta anterior + 51 da busca de clipes por gênero +
-  56 da varredura página por página do Metal Archives (Search albums,
-  dezembro/2026, 8 páginas, 1.452 lançamentos conferidos; prioridade para
-  Single/EP/Full-length e vídeo oficial de banda/gravadora)
-- Gêneros: death 28, metalcore 21, heavy/power 20, doom/sludge 17,
-  outros 14, prog 13, black 12, thrash 11
+- Lançamentos: 310 (136 de dezembro/2026 + 174 de novembro/2026)
+- Origem: dezembro — 29 da coleta anterior + 51 da busca de clipes por
+  gênero + 56 da varredura página por página do Metal Archives (Search
+  albums, dezembro/2026, 8 páginas, 1.452 lançamentos conferidos);
+  novembro — varredura página por página do Metal Archives (12 páginas,
+  2.313 lançamentos conferidos) + frentes de busca por gênero. Prioridade
+  para Single/EP/Full-length e vídeo oficial de banda/gravadora.
+- Gêneros: death 68, heavy/power 52, metalcore 46, doom/sludge 44,
+  outros 30, thrash 24, prog 24, black 22
 
 ## Revisão dos vídeos
 
-Todos os 136 vídeos desta coleta responderam à conferência de incorporação
-(oEmbed) em 22 de dezembro de 2026: 136 incorporáveis, nenhum removido.
+Todos os 310 vídeos desta coleta responderam à conferência de incorporação
+(oEmbed) em 22 de dezembro de 2026: 310 incorporáveis, nenhum removido.
 O player usa `referrerpolicy="strict-origin-when-cross-origin"`.
