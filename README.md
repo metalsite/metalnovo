@@ -22,7 +22,7 @@ Site ao vivo: https://metalsite.github.io/metalnovo/
 ## Coleta atual
 
 - Data: 22 de dezembro de 2026
-- Lançamentos: 136 (33 na semana, 136 no mês)
+- Lançamentos: 136 (37 na semana, 136 no mês)
 - Origem: 29 da coleta anterior + 51 da busca de clipes por gênero +
   56 da varredura página por página do Metal Archives (Search albums,
   dezembro/2026, 8 páginas, 1.452 lançamentos conferidos; prioridade para
