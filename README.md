@@ -37,3 +37,5 @@ Site ao vivo: https://metalsite.github.io/metalnovo/
 Todos os 310 vídeos desta coleta responderam à conferência de incorporação
 (oEmbed) em 22 de dezembro de 2026: 310 incorporáveis, nenhum removido.
 O player usa `referrerpolicy="strict-origin-when-cross-origin"`.
+
+<!-- deploy 2026-12-22 -->
