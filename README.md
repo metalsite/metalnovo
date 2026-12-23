@@ -48,3 +48,6 @@ lyric/visualizer/Topic/áudio oficial/não embedável).
 O player usa `referrerpolicy="strict-origin-when-cross-origin"`.
 
 <!-- deploy 2026-12-23: setembro/2026, 821 -->
+
+## Rádio por gênero
+No topo do site: rádio 24h por gênero (só áudio, imagem oculta) tocando em sequência embaralhada os clipes do próprio catálogo daquele gênero; clicar no gênero inicia/pausa, com botões pausar e próxima.

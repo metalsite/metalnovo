@@ -77,6 +77,21 @@
   .links a{font-weight:600}
   .links a.src{color:var(--dim);font-weight:400}
   footer{margin-top:3rem;border-top:2px solid var(--border);padding-top:1rem;color:var(--dim);font-size:.92rem}
+
+  .radio{margin-top:1rem;border:2px solid var(--border);background:var(--ink);color:var(--on-ink);padding:1rem;box-shadow:5px 5px 0 var(--blood)}
+  .radio h2{font-family:Anton,"Arial Narrow",sans-serif;text-transform:uppercase;margin:0;font-size:1.4rem}
+  .radio .sub{margin:.25rem 0 .75rem;opacity:.85}
+  .radio .genres{display:flex;flex-wrap:wrap;gap:.5rem}
+  .radio .genres button{border:2px solid currentColor;background:transparent;color:inherit;padding:.45rem .8rem}
+  .radio .genres button[aria-pressed="true"]{background:var(--blood);border-color:var(--blood);color:#fff}
+  .radio .now{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.85rem;font-family:"Barlow Condensed",sans-serif;font-size:1.1rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  .radio .now button{border:2px solid currentColor;background:transparent;color:inherit;padding:.3rem .7rem}
+  .radio .eq{display:inline-flex;gap:3px;align-items:flex-end;height:1rem}
+  .radio .eq i{width:4px;background:var(--accent);height:30%}
+  .radio.playing .eq i{animation:eq .7s ease-in-out infinite alternate}
+  .radio.playing .eq i:nth-child(2){animation-delay:.2s}.radio.playing .eq i:nth-child(3){animation-delay:.4s}
+  @keyframes eq{from{height:20%}to{height:100%}}
+  #radio-player{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
   .empty{padding:3.5rem 0;text-align:center;font-family:"Barlow Condensed",sans-serif;font-size:1.25rem;letter-spacing:.12em;text-transform:uppercase}
 </style>
 </head>
@@ -87,6 +102,19 @@
     <p class="brand">Metal novo <b>/</b> toda semana</p>
     <p class="collected" id="collected">Carregando a coleta…</p>
   </div>
+
+  <section class="radio" id="radio" aria-label="Rádio por gênero">
+    <h2>📻 Rádio Metal Novo 24h</h2>
+    <p class="sub">Clica num gênero e ouve só o áudio, sem imagem: os clipes daquele gênero tocando em sequência embaralhada, sem parar.</p>
+    <div class="genres" id="radio-genres"></div>
+    <div class="now" id="radio-now" hidden>
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span id="radio-track"></span>
+      <button type="button" id="radio-toggle">⏸ Pausar</button>
+      <button type="button" id="radio-next">⏭ Próxima</button>
+    </div>
+    <div id="radio-player" aria-hidden="true"></div>
+  </section>
   <div id="app"><p class="empty">Afinando as guitarras…</p></div>
   <footer>
     <p>Coleta em veículos de metal (geral, Brasil e por gênero); só entra lançamento com vídeo
@@ -229,6 +257,7 @@ function renderListsOnly(){
 document.getElementById("app").addEventListener("click", e=>{
   const play = e.target.closest("[data-play]");
   if(play){
+    if(radio.ready && radio.playing) radio.player.pauseVideo();
     const id = play.dataset.play;
     play.parentElement.innerHTML =
       `<iframe src="${embed(id,true)}" title="Vídeo do lançamento" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-presentation" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
@@ -250,6 +279,72 @@ document.getElementById("app").addEventListener("click", e=>{
   if(genre){ state.genre = genre.dataset.genre; render(); }
 });
 
+
+// ---- Rádio por gênero (só áudio, imagem oculta) ----
+const radio = {genre:null, queue:[], idx:0, player:null, ready:false, playing:false};
+function shuffle(a){ for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+function radioUI(){
+  document.querySelectorAll("#radio-genres button").forEach(b=>
+    b.setAttribute("aria-pressed", String(b.dataset.rgenre===radio.genre)));
+  document.getElementById("radio").classList.toggle("playing", radio.playing);
+  document.getElementById("radio-toggle").textContent = radio.playing ? "⏸ Pausar" : "▶ Tocar";
+  const cur = radio.queue[radio.idx];
+  if(cur) document.getElementById("radio-track").textContent =
+    "♪ " + GENRES[radio.genre] + " · " + cur.band + " — “" + cur.title + "”";
+}
+function radioPlayCurrent(){
+  const cur = radio.queue[radio.idx];
+  if(!cur || !radio.ready) return;
+  radio.player.loadVideoById(cur.videoId);
+  document.getElementById("radio-now").hidden = false;
+  radioUI();
+}
+function radioNext(){
+  radio.idx++;
+  if(radio.idx >= radio.queue.length){ shuffle(radio.queue); radio.idx = 0; }
+  radioPlayCurrent();
+}
+function radioStart(genre){
+  if(radio.genre === genre && radio.queue.length){ radioToggle(); return; }
+  radio.genre = genre;
+  radio.queue = shuffle(state.data.releases.filter(r=>r.genre===genre).slice());
+  radio.idx = 0;
+  radioPlayCurrent();
+}
+function radioToggle(){
+  if(!radio.ready || !radio.queue.length) return;
+  radio.playing ? radio.player.pauseVideo() : radio.player.playVideo();
+}
+function initRadio(){
+  const all = state.data.releases;
+  document.getElementById("radio-genres").innerHTML =
+    GENRE_ORDER.filter(g=>all.some(r=>r.genre===g))
+      .map(g=>`<button type="button" data-rgenre="${g}" aria-pressed="false">▶ ${GENRES[g]} (${all.filter(r=>r.genre===g).length})</button>`).join("");
+  document.getElementById("radio-genres").addEventListener("click", e=>{
+    const b = e.target.closest("[data-rgenre]");
+    if(b) radioStart(b.dataset.rgenre);
+  });
+  document.getElementById("radio-toggle").addEventListener("click", radioToggle);
+  document.getElementById("radio-next").addEventListener("click", radioNext);
+  const tag = document.createElement("script");
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+}
+window.onYouTubeIframeAPIReady = function(){
+  radio.player = new YT.Player("radio-player", {
+    width:"1", height:"1",
+    playerVars:{playsinline:1, rel:0},
+    events:{
+      onReady:()=>{ radio.ready = true; if(radio.queue.length) radioPlayCurrent(); },
+      onStateChange:e=>{
+        radio.playing = (e.data === YT.PlayerState.PLAYING);
+        if(e.data === YT.PlayerState.ENDED) radioNext(); else radioUI();
+      },
+      onError:()=>radioNext()
+    }
+  });
+};
+
 // Caminho relativo: funciona na raiz do domínio e em subpasta
 // (ex.: /lancamentos-de-metal/ dentro de outro site no GitHub Pages).
 fetch("./releases.json")
@@ -261,6 +356,7 @@ fetch("./releases.json")
     document.getElementById("collected").textContent =
       "Coleta de " + when + " · " + data.releases.length + " lançamentos";
     render();
+    initRadio();
   })
   .catch(() => {
     document.getElementById("collected").textContent = "";
