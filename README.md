@@ -22,8 +22,9 @@ Site ao vivo: https://metalsite.github.io/metalnovo/
 ## Coleta atual
 
 - Data: 24 de dezembro de 2026
-- Lançamentos: 1.024 (136 de dezembro/2026 + 174 de novembro/2026 +
-  270 de outubro/2026 + 241 de setembro/2026 + 203 de agosto/2026)
+- Lançamentos: 1.192 (142 de dezembro/2026 + 174 de novembro/2026 +
+  270 de outubro/2026 + 241 de setembro/2026 + 203 de agosto/2026 +
+  162 de julho/2026)
 - Origem: dezembro — 29 da coleta anterior + 51 da busca de clipes por
   gênero + 56 da varredura página por página do Metal Archives (Search
   albums, dezembro/2026, 8 páginas, 1.452 lançamentos conferidos);
@@ -35,7 +36,10 @@ Site ao vivo: https://metalsite.github.io/metalnovo/
   10 frentes paralelas (gênero, faixa de data, gravadoras, Brasil/LatAm)
   + listas semanais e imprensa;
   agosto — coleta por 10 frentes paralelas (gênero, faixa de data,
-  gravadoras, Brasil/LatAm) + listas semanais e imprensa, 315 brutos.
+  gravadoras, Brasil/LatAm) + listas semanais e imprensa, 315 brutos;
+  julho — 11 frentes paralelas (gêneros, gravadoras, Brasil/LatAm,
+  imprensa) + passada de novidades de dezembro (23/12: +6), 235 brutos,
+  QA oEmbed removeu 4.
   Prioridade para Single/EP/Full-length e vídeo oficial de
   banda/gravadora.
 - Gêneros: heavy/power 198, death 191, metalcore 154, doom/sludge 136,
